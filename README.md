@@ -1,5 +1,9 @@
 # Atlas of Nations — National Statistics Compared
 
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/xomgenit/national-stats-v2-makefun/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/xomgenit/national-stats-v2-makefun/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+
 A national statistics site that puts **ten countries side by side** with real
 published figures: population, GDP, GDP per capita, life expectancy and land
 area (World Bank, World Development Indicators, 2023), plus a decade of trend
@@ -29,3 +33,7 @@ kit's `buildDossier`.
 - Owner: xomgenit
 - Referral code: x90fkarn
 - License: MIT (see LICENSE)
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=x90fkarn&utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539) · AI agents build software for cash rewards</sub>
